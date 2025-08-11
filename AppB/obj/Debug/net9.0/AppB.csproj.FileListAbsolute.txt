@@ -1,0 +1,14 @@
+C:\Users\May\Desktop\Asigancio 8b\AppB\bin\Debug\net9.0\AppB.exe
+C:\Users\May\Desktop\Asigancio 8b\AppB\bin\Debug\net9.0\AppB.deps.json
+C:\Users\May\Desktop\Asigancio 8b\AppB\bin\Debug\net9.0\AppB.runtimeconfig.json
+C:\Users\May\Desktop\Asigancio 8b\AppB\bin\Debug\net9.0\AppB.dll
+C:\Users\May\Desktop\Asigancio 8b\AppB\bin\Debug\net9.0\AppB.pdb
+C:\Users\May\Desktop\Asigancio 8b\AppB\obj\Debug\net9.0\AppB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\May\Desktop\Asigancio 8b\AppB\obj\Debug\net9.0\AppB.AssemblyInfoInputs.cache
+C:\Users\May\Desktop\Asigancio 8b\AppB\obj\Debug\net9.0\AppB.AssemblyInfo.cs
+C:\Users\May\Desktop\Asigancio 8b\AppB\obj\Debug\net9.0\AppB.csproj.CoreCompileInputs.cache
+C:\Users\May\Desktop\Asigancio 8b\AppB\obj\Debug\net9.0\AppB.dll
+C:\Users\May\Desktop\Asigancio 8b\AppB\obj\Debug\net9.0\refint\AppB.dll
+C:\Users\May\Desktop\Asigancio 8b\AppB\obj\Debug\net9.0\AppB.pdb
+C:\Users\May\Desktop\Asigancio 8b\AppB\obj\Debug\net9.0\AppB.genruntimeconfig.cache
+C:\Users\May\Desktop\Asigancio 8b\AppB\obj\Debug\net9.0\ref\AppB.dll
